@@ -270,6 +270,11 @@ section.section-tight { padding-top: 24px; }
 .tile-accent p { color: #e3ecff; }
 .tile-accent .num { color: #fff; opacity: 0.8; }
 
+.bento-audience { grid-template-columns: repeat(3, 1fr); }
+.bento-audience .tile { min-height: 260px; background: var(--tint); border-color: transparent; }
+.bento-audience .tile .num { background: #fff; }
+.fact-strip { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+
 /* Statement band */
 .band { background: var(--navy); padding: 72px 0; }
 .band-text { color: #fff; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; max-width: 30ch; }
