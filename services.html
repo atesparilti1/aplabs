@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <meta name="theme-color" content="#0b1a3a">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261215">
 </head>
 <body>
 
@@ -27,55 +27,88 @@
 
 <main id="main">
   <div class="page-hero">
-    <div class="wrap">
-      <p class="eyebrow">Services</p>
-      <h1>Software scoped to the problem in front of you.</h1>
-      <p>We take on focused projects, from internal tools to full products. Every engagement starts with how your work actually runs.</p>
+    <div class="wrap page-hero-grid">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h1>Software scoped to the problem in front of you.</h1>
+        <p>Focused projects, from internal tools to full products. Every engagement starts with how your work actually runs.</p>
+      </div>
+      <nav class="jump" aria-label="Services on this page">
+        <a href="#custom">Custom software and internal tools</a>
+        <a href="#apps">Web and mobile apps</a>
+        <a href="#analytics">Data analytics and dashboards</a>
+        <a href="#automation">AI and process automation</a>
+        <a href="#forecasting">Forecasting and planning tools</a>
+      </nav>
     </div>
   </div>
 
-  <section class="section-tight" aria-label="Our services">
+  <section class="services" aria-label="Our services">
     <div class="wrap">
-      <div class="service-row">
-        <span class="num">01</span>
+      <div class="service-row" id="custom">
         <h2>Custom software and internal tools</h2>
         <p>Replace the spreadsheets and manual handoffs with a tool built around your team's workflow. Designed to be used every day, not just demoed.</p>
       </div>
-      <div class="service-row">
-        <span class="num">02</span>
-        <h2>Web and mobile applications</h2>
+      <div class="service-row" id="apps">
+        <h2>Web and mobile apps</h2>
         <p>From a first working prototype to a production app. We keep scope small at the start and expand only when the value is proven.</p>
       </div>
-      <div class="service-row">
-        <span class="num">03</span>
+      <div class="service-row" id="analytics">
         <h2>Data analytics and dashboards</h2>
         <p>Connect your operational data and present it in dashboards that answer the questions your team asks every week.</p>
       </div>
-      <div class="service-row">
-        <span class="num">04</span>
+      <div class="service-row" id="automation">
         <h2>AI and process automation</h2>
         <p>Find the repetitive steps that take hours each week and automate them, with clear checks so people stay in control.</p>
       </div>
-      <div class="service-row">
-        <span class="num">05</span>
-        <h2>Forecasting and planning tools</h2>
-        <p>Demand, inventory and capacity models that help you order the right amount at the right time and reduce days without stock.</p>
+      <div class="service-feature" id="forecasting">
+        <div>
+          <h2>Forecasting and planning tools</h2>
+          <p>Demand, inventory and capacity models that help you order the right amount at the right time. Built for retail, grocery and any team that plans stock or staff ahead.</p>
+        </div>
+        <ul class="feature-tags" aria-label="Planning areas">
+          <li>Inventory</li>
+          <li>Demand</li>
+          <li>Capacity</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section-alt">
+  <section class="method">
     <div class="wrap">
-      <div class="cta">
-        <div>
-          <h2>Not sure which service you need?</h2>
-          <p>Describe the process that slows you down. We will tell you honestly whether software is the answer.</p>
-        </div>
-        <a href="contact.html" class="btn btn-primary">Send us a message</a>
+      <h2>How every project runs.</h2>
+      <ul class="method-list">
+        <li>
+          <h3>Understand the process</h3>
+          <p>An industrial engineering background means we start with how the work flows, not with the code.</p>
+        </li>
+        <li>
+          <h3>Build it end to end</h3>
+          <p>Full-stack development, from the data model to the screen your team uses.</p>
+        </li>
+        <li>
+          <h3>Ship in small steps</h3>
+          <p>Small scope, short feedback loops, shipped fast.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap closing-grid">
+      <div class="closing-copy">
+        <h2>Not sure which service you need?</h2>
+        <p>Describe the process that slows your team down and we will look at it with you.</p>
+      </div>
+      <div class="closing-actions">
+        <a href="contact.html" class="btn btn-light">Send a message</a>
+        <p class="closing-mail">Or email <a href="mailto:atesparilti@gmail.com">atesparilti@gmail.com</a></p>
       </div>
     </div>
   </section>
 </main>
+
 
 <footer class="site-footer">
   <div class="wrap">

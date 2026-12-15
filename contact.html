@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <meta name="theme-color" content="#0b1a3a">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261215">
 </head>
 <body>
 
@@ -26,17 +26,17 @@
 </header>
 
 <main id="main">
-  <div class="page-hero">
+  <div class="page-hero page-hero-compact">
     <div class="wrap">
       <p class="eyebrow">Contact</p>
       <h1>Tell us about the work that slows your team down.</h1>
-      <p>Send us a short message about the problem. We will get back to you with a clear next step.</p>
+      <p>Have a process that should be software by now? Send us a message.</p>
     </div>
   </div>
 
-  <section class="section-tight" aria-label="Contact details and form">
+  <section class="contact-section" aria-label="Contact details and form">
     <div class="wrap contact-grid">
-      <div>
+      <div class="contact-side">
         <div class="contact-item">
           <p class="label">Email</p>
           <a href="mailto:atesparilti@gmail.com">atesparilti@gmail.com</a>
@@ -49,32 +49,40 @@
           <p class="label">LinkedIn</p>
           <a href="https://www.linkedin.com/company/147132015/" target="_blank" rel="noopener noreferrer">AP Labs on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
+
+        <div class="brief">
+          <h2>What helps us most</h2>
+          <ul>
+            <li>How the process runs today</li>
+            <li>Who works with it and which tools they use</li>
+            <li>What you would like to change first</li>
+          </ul>
+        </div>
       </div>
 
-      <div>
-        <div class="card form-card">
-          <h2 id="form-title">Tell us about your project</h2>
-          <p>Submitting opens your email app with the message addressed to us.</p>
-          <form class="contact-form" action="mailto:atesparilti@gmail.com" method="post" enctype="text/plain" aria-labelledby="form-title">
-            <label>Name
-              <input name="name" autocomplete="name" required>
-            </label>
-            <label>Company <span class="optional">(optional)</span>
-              <input name="company" autocomplete="organization">
-            </label>
-            <label>Email
-              <input name="email" type="email" autocomplete="email" required>
-            </label>
-            <label>What slows your team down?
-              <textarea name="message" rows="5" required></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary">Send message</button>
-          </form>
-        </div>
+      <div class="card form-card">
+        <h2 id="form-title">Tell us about your project</h2>
+        <p>Submitting opens your email app with the message addressed to us.</p>
+        <form class="contact-form" action="mailto:atesparilti@gmail.com" method="post" enctype="text/plain" aria-labelledby="form-title">
+          <label>Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>Company <span class="optional">(optional)</span>
+            <input name="company" autocomplete="organization">
+          </label>
+          <label>Email
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label>What slows your team down?
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
       </div>
     </div>
   </section>
 </main>
+
 
 <footer class="site-footer">
   <div class="wrap">
