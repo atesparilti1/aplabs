@@ -8,7 +8,8 @@
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <meta name="theme-color" content="#0b1a3a">
-  <link rel="stylesheet" href="styles.css?v=20261215">
+  <link rel="stylesheet" href="styles.css?v=20261215b">
+  <script src="js/site.js?v=20261215b"></script>
 </head>
 <body>
 
@@ -29,16 +30,16 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <h1>Your process, built as software.</h1>
-        <p class="lead">AP Labs is an independent software studio in Eindhoven. We map how the work flows, then build software around it.</p>
-        <div class="actions">
-          <a href="contact.html" class="btn btn-accent">Send a message</a>
+        <h1 class="enter e1">Your process, built as software.</h1>
+        <p class="lead enter e2">AP Labs is an independent software studio in Eindhoven. We map how the work flows, then build software around it.</p>
+        <div class="actions enter e3">
+          <a href="contact.html" class="btn btn-accent btn-arrow">Send a message</a>
           <a href="services.html" class="btn btn-ghost-light">View services</a>
         </div>
       </div>
 
       <div class="shift">
-        <div class="shift-from">
+        <div class="shift-from enter e3">
           <p class="shift-label">Today</p>
           <ul>
             <li>Spreadsheets passed around by email</li>
@@ -46,7 +47,7 @@
             <li>The same data typed in twice</li>
           </ul>
         </div>
-        <div class="shift-to">
+        <div class="shift-to enter e5">
           <p class="shift-label">With AP Labs</p>
           <p class="shift-result">One tool, shaped around your process.</p>
         </div>
@@ -56,33 +57,49 @@
 
   <section class="caps">
     <div class="wrap">
-      <div class="section-head">
+      <div class="section-head reveal">
         <h2>What we build.</h2>
       </div>
       <div class="cap-grid">
-        <article class="cap cap-lead">
-          <h3>Custom software and internal tools</h3>
+        <article class="cap cap-lead reveal">
+          <ul class="cap-tags">
+            <li>Internal tools</li>
+            <li>Daily use</li>
+          </ul>
+          <h3><a href="services.html#custom">Custom software and internal tools</a></h3>
           <p>Built around how your team works, not around a generic template. It replaces the spreadsheets and manual handoffs that slow you down.</p>
         </article>
-        <article class="cap cap-web">
-          <h3>Web and mobile apps</h3>
+        <article class="cap cap-web reveal">
+          <ul class="cap-tags">
+            <li>Prototype</li>
+            <li>Production app</li>
+          </ul>
+          <h3><a href="services.html#apps">Web and mobile apps</a></h3>
           <p>Responsive web and mobile apps, released in small, reviewable steps.</p>
         </article>
-        <article class="cap cap-data">
-          <h3>Data analytics and dashboards</h3>
+        <article class="cap cap-data reveal">
+          <ul class="cap-tags">
+            <li>Operational data</li>
+            <li>Dashboards</li>
+          </ul>
+          <h3><a href="services.html#analytics">Data analytics and dashboards</a></h3>
           <p>Operational data turned into numbers your team can act on.</p>
         </article>
-        <article class="cap cap-auto">
-          <h3>AI and process automation</h3>
+        <article class="cap cap-auto reveal">
+          <ul class="cap-tags">
+            <li>Repetitive steps</li>
+            <li>Human checks</li>
+          </ul>
+          <h3><a href="services.html#automation">AI and process automation</a></h3>
           <p>Repetitive manual work, handled by software.</p>
         </article>
-        <article class="cap cap-plan">
-          <ul class="cap-tags" aria-label="Planning areas">
+        <article class="cap cap-plan reveal">
+          <ul class="cap-tags">
             <li>Inventory</li>
             <li>Demand</li>
             <li>Capacity</li>
           </ul>
-          <h3>Forecasting and planning tools</h3>
+          <h3><a href="services.html#forecasting">Forecasting and planning tools</a></h3>
           <p>Models that help you order the right amount and plan capacity at the right time.</p>
         </article>
       </div>
@@ -91,22 +108,26 @@
 
   <section class="approach">
     <div class="wrap">
-      <h2 class="statement">Industrial engineering to understand the process. <span>Full&#8209;stack development to build it.</span></h2>
-      <p class="statement-sub">Small scope, short feedback loops, shipped fast.</p>
+      <h2 class="statement reveal"><span>Industrial engineering to understand the process.</span> <span class="statement-b">Full&#8209;stack development to build it.</span></h2>
+      <p class="statement-sub reveal">Small scope, short feedback loops, shipped fast.</p>
       <ol class="process">
-        <li>
+        <li class="reveal">
+          <span class="step-num" aria-hidden="true">01</span>
           <h3>Map the process</h3>
           <p>We learn how the work flows today, where it stalls and who touches it.</p>
         </li>
-        <li>
+        <li class="reveal">
+          <span class="step-num" aria-hidden="true">02</span>
           <h3>Build the smallest useful version</h3>
           <p>A focused first scope your team can use quickly.</p>
         </li>
-        <li>
+        <li class="reveal">
+          <span class="step-num" aria-hidden="true">03</span>
           <h3>Iterate in short loops</h3>
           <p>Regular check-ins with the people who use it, adjusting as we go.</p>
         </li>
-        <li>
+        <li class="reveal">
+          <span class="step-num" aria-hidden="true">04</span>
           <h3>Ship and maintain</h3>
           <p>Production software your team relies on, not a demo that gets forgotten.</p>
         </li>
@@ -116,20 +137,20 @@
 
   <section class="audience">
     <div class="wrap audience-grid">
-      <div>
+      <div class="reveal">
         <h2>Who we work with.</h2>
         <p class="intro">Teams that have outgrown their spreadsheets.</p>
       </div>
       <ul class="audience-list">
-        <li>
+        <li class="reveal">
           <h3>Retail and grocery</h3>
           <p>Stock levels, reorder timing and demand forecasts that keep shelves full without overstocking.</p>
         </li>
-        <li>
+        <li class="reveal">
           <h3>Small and mid-sized businesses</h3>
           <p>Operations software sized to your team, without the weight of an enterprise platform.</p>
         </li>
-        <li>
+        <li class="reveal">
           <h3>SaaS and product teams</h3>
           <p>Internal tools, dashboards and automation your product team can extend and own.</p>
         </li>
@@ -139,12 +160,12 @@
 
   <section class="closing">
     <div class="wrap closing-grid">
-      <div class="closing-copy">
+      <div class="closing-copy reveal">
         <h2>Have a process that should be software by now?</h2>
         <p>Tell us how it runs today and what slows your team down.</p>
       </div>
-      <div class="closing-actions">
-        <a href="contact.html" class="btn btn-light">Send a message</a>
+      <div class="closing-actions reveal">
+        <a href="contact.html" class="btn btn-light btn-arrow">Send a message</a>
         <p class="closing-mail">Or email <a href="mailto:atesparilti@gmail.com">atesparilti@gmail.com</a></p>
       </div>
     </div>

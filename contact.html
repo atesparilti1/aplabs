@@ -8,7 +8,8 @@
   <link rel="icon" type="image/png" href="assets/logo.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <meta name="theme-color" content="#0b1a3a">
-  <link rel="stylesheet" href="styles.css?v=20261215">
+  <link rel="stylesheet" href="styles.css?v=20261215b">
+  <script src="js/site.js?v=20261215b"></script>
 </head>
 <body>
 
@@ -26,57 +27,62 @@
 </header>
 
 <main id="main">
-  <div class="page-hero page-hero-compact">
-    <div class="wrap">
-      <p class="eyebrow">Contact</p>
-      <h1>Tell us about the work that slows your team down.</h1>
-      <p>Have a process that should be software by now? Send us a message.</p>
+  <div class="page-hero">
+    <div class="wrap page-hero-grid">
+      <div class="enter e1">
+        <p class="eyebrow">Contact</p>
+        <h1>Tell us about the work that slows your team down.</h1>
+        <p>Have a process that should be software by now? Send us a message.</p>
+      </div>
+      <div class="brief enter e3">
+        <h2>What helps us most</h2>
+        <ul>
+          <li>How the process runs today</li>
+          <li>Who works with it and which tools they use</li>
+          <li>What you would like to change first</li>
+        </ul>
+      </div>
     </div>
   </div>
 
   <section class="contact-section" aria-label="Contact details and form">
     <div class="wrap contact-grid">
       <div class="contact-side">
-        <div class="contact-item">
+        <div class="contact-item reveal">
           <p class="label">Email</p>
           <a href="mailto:atesparilti@gmail.com">atesparilti@gmail.com</a>
         </div>
-        <div class="contact-item">
+        <div class="contact-item reveal">
           <p class="label">Location</p>
           <span>Eindhoven, the Netherlands</span>
         </div>
-        <div class="contact-item">
+        <div class="contact-item reveal">
           <p class="label">LinkedIn</p>
           <a href="https://www.linkedin.com/company/147132015/" target="_blank" rel="noopener noreferrer">AP Labs on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
-
-        <div class="brief">
-          <h2>What helps us most</h2>
-          <ul>
-            <li>How the process runs today</li>
-            <li>Who works with it and which tools they use</li>
-            <li>What you would like to change first</li>
-          </ul>
-        </div>
       </div>
 
-      <div class="card form-card">
-        <h2 id="form-title">Tell us about your project</h2>
-        <p>Submitting opens your email app with the message addressed to us.</p>
+      <div class="card form-card reveal">
+        <div class="form-intro">
+          <h2 id="form-title">Tell us about your project</h2>
+          <p>Submitting opens your email app with the message addressed to us.</p>
+        </div>
         <form class="contact-form" action="mailto:atesparilti@gmail.com" method="post" enctype="text/plain" aria-labelledby="form-title">
-          <label>Name
-            <input name="name" autocomplete="name" required>
-          </label>
-          <label>Company <span class="optional">(optional)</span>
-            <input name="company" autocomplete="organization">
-          </label>
-          <label>Email
+          <div class="form-row">
+            <label><span>Name</span>
+              <input name="name" autocomplete="name" required>
+            </label>
+            <label><span>Company <span class="optional">(optional)</span></span>
+              <input name="company" autocomplete="organization">
+            </label>
+          </div>
+          <label><span>Email</span>
             <input name="email" type="email" autocomplete="email" required>
           </label>
-          <label>What slows your team down?
+          <label><span>What slows your team down?</span>
             <textarea name="message" rows="5" required></textarea>
           </label>
-          <button type="submit" class="btn btn-primary">Send message</button>
+          <button type="submit" class="btn btn-primary btn-arrow">Send message</button>
         </form>
       </div>
     </div>
