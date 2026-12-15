@@ -248,7 +248,50 @@ section.section-tight { padding-top: 24px; }
 .site-footer { background: var(--deep); }
 .footer-brand img { box-shadow: 0 0 0 1px rgba(159,184,234,0.25); }
 
+/* Bento capability grid */
+.bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.tile {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 32px; display: flex; flex-direction: column; justify-content: flex-end; min-height: 230px;
+  transition: border-color .2s ease, transform .2s ease;
+}
+.tile:hover { border-color: var(--accent); }
+.tile:active { transform: scale(0.99); }
+.tile h3 { font-size: 20px; letter-spacing: -0.01em; margin: 0 0 8px; }
+.tile p { color: var(--ink-soft); font-size: 15px; }
+.tile .num { margin-bottom: auto; padding-bottom: 24px; }
+.tile-wide { grid-column: span 2; }
+.tile-dark { background: var(--navy); border-color: var(--navy); }
+.tile-dark h3 { color: #fff; }
+.tile-dark p { color: #c9d4ea; }
+.tile-dark .num { color: var(--sky); }
+.tile-accent { background: var(--accent); border-color: var(--accent); }
+.tile-accent h3, .tile-accent p { color: #fff; }
+.tile-accent p { color: #e3ecff; }
+.tile-accent .num { color: #fff; opacity: 0.8; }
+
+/* Statement band */
+.band { background: var(--navy); padding: 72px 0; }
+.band-text { color: #fff; font-size: clamp(26px, 3.6vw, 42px); line-height: 1.2; letter-spacing: -0.02em; font-weight: 600; max-width: 30ch; }
+.band-text span { color: var(--sky); }
+
+/* Process steps */
+.steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: none; position: relative; }
+.steps::before { content: ""; position: absolute; left: 24px; right: 24px; top: 23px; height: 2px; background: linear-gradient(90deg, var(--accent), var(--sky)); opacity: .35; }
+.steps li { position: relative; padding-top: 0; }
+.step-n {
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 24px;
+  box-shadow: 0 0 0 6px var(--tint);
+}
+.steps h3 { font-size: 18px; letter-spacing: -0.01em; margin-bottom: 8px; color: var(--navy); }
+.steps p { color: var(--ink-soft); font-size: 15px; }
+
 @media (max-width: 860px) {
+  .bento { grid-template-columns: 1fr 1fr; }
+  .tile-wide { grid-column: span 2; }
+  .steps { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .steps::before { display: none; }
   .hero-grid { grid-template-columns: 1fr; gap: 48px; }
   .hero-figure { order: 2; max-width: 520px; }
 }
